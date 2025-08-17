@@ -1,0 +1,19 @@
+fastapi==0.110.0
+uvicorn==0.29.0
+
+# For handling CORS (cross-origin requests from React)
+python-multipart==0.0.9
+aiofiles==23.2.1
+requests==2.31.0
+httpx==0.27.0
+
+# Optional: Pydantic for data validation (FastAPI already depends on it)
+pydantic==2.6.4
+pydantic-core==2.16.3
+beautifulsoup==4-4.13.4
+
+# Optional: For working with databases (e.g., SQLAlchemy)
+sqlalchemy==2.0.30
+
+# Optional: For managing environment variables
+python-dotenv==1.0.1

@@ -1,0 +1,47 @@
+# -------- Python (Backend) --------
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.db
+*.sqlite3
+*.log
+*.pot
+
+# Virtual environment
+venv/
+.env
+.env.*
+
+# Debug / screenshots
+debug_screenshots/
+
+# Testing
+.pytest_cache/
+.coverage
+.tox/
+.mypy_cache/
+.cache/
+
+# -------- Node.js (Frontend) --------
+frontend/node_modules/
+frontend/dist/
+frontend/build/
+
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Environment
+frontend/.env
+frontend/.env.*
+
+# -------- OS / Editor Files --------
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
